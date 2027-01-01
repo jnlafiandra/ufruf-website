@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Ufruf weekend</title>
+<meta name="claude:search" content="Guest website for an Ufruf, the Shabbos before a wedding, in Far Rockaway and Lawrence, NY. Guests read the welcome, what an Ufruf is, the Friday night and Shabbos schedule, and a map with the walking route, and can print it all on one page. Deep wine color with tossed wrapped candies. Also: aufruf, event site, wedding weekend guide.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0711);--ink:light-dark(#2a0a18,#fbe9ef);--soft:light-dark(#6b4555,#d3aebd);--wine:#5b1030;--key:light-dark(#8a1548,#ff9dbb);--tint:light-dark(#fdeaf0,#35101f);--line:light-dark(#e8c9d4,#5a2639)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4.5vw,42px)}h3{font-size:25px}p{margin:0}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1120px;margin:auto}
+a{color:var(--key);text-underline-offset:3px}:focus-visible{outline:3px solid #ffd34d;outline-offset:3px}
+.btn{font:700 17px Assistant,sans-serif;min-height:48px;padding:10px 22px;border:0;border-radius:99px;background:#ffd34d;color:#2a0a18;cursor:pointer}
+.po{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+.hero{background:var(--wine);color:#fff;position:relative;overflow:hidden;padding-top:0}
+.hero nav{display:flex;flex-wrap:wrap;gap:0 26px;margin-bottom:clamp(20px,4vw,48px)}
+.hero nav a{color:#ffdbe5;text-decoration:none;font-weight:600;padding:14px 0}.hero nav a:hover{text-decoration:underline}
+.hero .g{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(38px,6.4vw,64px)}.he{font:500 clamp(24px,3.4vw,34px)/1.2 "Frank Ruhl Libre",serif;color:#ffb3c8;margin-bottom:10px}
+.hero .lead{margin:20px 0;font-size:19px;max-width:34em}.when{font-weight:700;color:#ffd34d;margin-bottom:24px}
+.pic{position:relative;max-width:380px;width:100%;margin:auto;padding:0 26px}
+.photo{aspect-ratio:4/5;border-radius:999px 999px 14px 14px;background:#f8dbe4;color:#5b1030;border:6px solid #fff;display:grid;place-items:center;text-align:center;font-weight:600;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.c{position:absolute;width:74px;transform:rotate(var(--r))}
+@media(max-width:620px){.hero .g{grid-template-columns:1fr}.pic{max-width:290px}.c{width:58px}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="candy" viewBox="0 0 100 50">
+<path d="M29 25 5 7q5 9 1 18 4 9-1 18zM71 25 95 7q-5 9-1 18-4 9 1 18z" fill="currentColor"/><path d="M29 25 5 43q4-9 1-18zM71 25 95 43q-4-9-1-18z" fill="#000" opacity=".18"/>
+<ellipse cx="50" cy="25" rx="25" ry="19" fill="currentColor"/><path d="M26 30a25 19 0 0 0 48 0q-24 9-48 0z" fill="#000" opacity=".18"/><path d="M43 7q-9 18 0 36M58 7q9 18 0 36" stroke="#fff" stroke-width="4" fill="none" opacity=".65"/><path d="M33 17q5-6 11-7" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></symbol></svg>
+<header class="hero band"><div class="in">
+<nav class="np" aria-label="Sections"><a href="#what">What is an Ufruf?</a><a href="#schedule">Schedule</a><a href="#places">Map</a></nav>
+<div class="g"><div>
+<p class="he" lang="yi" dir="rtl" style="text-align:left">אויפרוף</p>
+<h1>Welcome to my Ufruf</h1>
+<p class="lead">I’m so glad you’re coming to celebrate with me before the wedding. Here is where to be and when, from Friday night through Shabbos lunch.</p>
+<p class="when">Far Rockaway and Lawrence, NY. Date to be added.</p>
+<button class="btn np" id="print" type="button">Print the one-page guide</button>
+</div>
+<div class="pic np">
+<!-- PHOTO: replace the <span> below with <img src="photo.jpg" alt="Your name"> -->
+<div class="photo"><span>Photo goes here</span></div>
+<svg class="c" style="color:#ffb000;left:-14px;top:12%;--r:-28deg" viewBox="0 0 100 50" aria-hidden="true"><use href="#candy"/></svg>
+<svg class="c" style="color:#ff5c8a;right:-6px;top:3%;--r:24deg" viewBox="0 0 100 50" aria-hidden="true"><use href="#candy"/></svg>
+<svg class="c" style="color:#2fb6a8;right:-22px;top:44%;--r:-16deg" viewBox="0 0 100 50" aria-hidden="true"><use href="#candy"/></svg>
+<svg class="c" style="color:#ff7a3d;left:-20px;top:58%;--r:38deg" viewBox="0 0 100 50" aria-hidden="true"><use href="#candy"/></svg>
+<svg class="c" style="color:#ffd34d;right:4px;bottom:-4%;--r:12deg" viewBox="0 0 100 50" aria-hidden="true"><use href="#candy"/></svg>
+</div></div></div></header>
+
+<style>.what .in{display:grid;grid-template-columns:1fr 1.7fr;gap:18px clamp(24px,5vw,72px)}.what p+p{margin-top:12px}@media(max-width:620px){.what .in{grid-template-columns:1fr}}</style>
+<main><section class="what band" id="what"><div class="in"><h2>What is an Ufruf?</h2><div>
+<p><b>Ufruf</b> is Yiddish for “calling up.” On the Shabbos before his wedding, the groom is called up to the Torah during morning services to say the blessings over the reading.</p>
+<p>When he finishes, everyone showers him with candy, as a wish for a sweet life together. Then the community celebrates with food, singing and a lot of “mazel tov!”</p></div></div></section>
+
+<style>
+.sched{background:var(--tint)}.days{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,5vw,72px);margin-top:28px}
+.days h3{padding-bottom:12px;border-bottom:3px solid var(--key)}.days ol{list-style:none;margin:0;padding:0}
+.days li{display:grid;grid-template-columns:6.2em 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}.days li:last-child{border:0}
+.t{font:700 23px/1.15 "Frank Ruhl Libre",serif;color:var(--key)}.days b{font-size:19px;display:block;line-height:1.3}.tip{font-weight:700;color:var(--key)}
+@media(max-width:620px){.days{grid-template-columns:1fr}}
+</style>
+<section class="sched band" id="schedule"><div class="in"><h2>Schedule</h2><div class="days">
+<div><h3>Friday night</h3><ol>
+<li><span class="t">4:27 pm</span><div><b>Friday night services</b>Shor Yoshuv Institute. About 1 hour.</div></li>
+<li><span class="t">After services</span><div><b>Shabbos dinner</b>Rabbi Hurwitz’s house, 12-17 Channing Rd, Far Rockaway.</div></li>
+<li><span class="t">After dinner</span><div><b>Good night</b>Everyone heads back to their accommodations.</div></li></ol></div>
+<div><h3>Shabbos day</h3><ol>
+<li><span class="t">8:45 am</span><div><b>Shabbos morning services</b>Shor Yoshuv Institute. About 1½ hours. <span class="tip">You don’t have to be there until 9:30.</span></div></li>
+<li><span class="t">After services</span><div><b>Kiddush</b>Blessing over wine, with food, right after services in the same room.</div></li>
+<li><span class="t">12:00 pm</span><div><b>Shabbos lunch</b>Host to be announced. Festivities conclude with lunch.</div></li>
+<li><span class="t">After lunch</span><div><b>Stay for the rest of Shabbos</b>Everyone is invited to stay through the end of Shabbos.</div></li></ol></div>
+</div></div></section>
+
+<style>
+.ven{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:28px 0 14px}.ven article{background:var(--wine);color:#fff;border-radius:16px;padding:26px}
+.ven a{color:#ffd34d;font-weight:700;display:inline-block;padding:10px 0}.ven .for{color:#ffc4d4}.ven h3{margin-bottom:8px}
+.map{overflow-x:auto;border-radius:16px;margin-top:20px}.map svg{display:block;width:100%;min-width:640px;font-family:Assistant,sans-serif}.cr{font-size:14px;color:var(--soft);margin:6px 0 28px}
+.sw{display:none}.walk{columns:2;column-gap:clamp(28px,5vw,72px);margin:14px 0 0;padding:0 0 0 1.4em}.walk li{padding:5px 0 5px 4px;break-inside:avoid}.walk li::marker{font-weight:700;color:var(--key)}
+@media(max-width:620px){.ven{grid-template-columns:1fr}.walk{columns:1}.sw{display:inline}}
+</style>
+<section class="band" id="places"><div class="in"><h2>Where to go</h2>
+<div class="ven">
+<article><h3>Shor Yoshuv Institute</h3><p>1 Cedarlawn Ave, Lawrence, NY 11559</p><p class="for">All services, and Kiddush</p><a class="np" href="https://www.google.com/maps/dir/?api=1&destination=1+Cedarlawn+Ave+Lawrence+NY+11559">Get directions</a></article>
+<article><h3>Rabbi Hurwitz’s house</h3><p>12-17 Channing Rd, Far Rockaway, NY 11691</p><p class="for">Friday night dinner</p><a class="np" href="https://www.google.com/maps/dir/?api=1&origin=1+Cedarlawn+Ave+Lawrence+NY+11559&destination=12-17+Channing+Rd+Far+Rockaway+NY+11691&travelmode=walking">Walking route from Shor Yoshuv</a></article>
+</div>
+<div class="rt"><div><div class="map" tabindex="0" role="region" aria-label="Map, scrolls sideways on small screens"><svg viewBox="0 0 980 530" role="img" aria-label="Street map with pins at Shor Yoshuv Institute and Rabbi Hurwitz’s house, and the walking route between them"><image href="map.jpg" width="980" height="530"/><rect width="980" height="530" fill="#fff" opacity=".22"/><path d="M847.0 452.1 859.3 451.9 863.4 447.6 886.9 423.3 853.9 389.5 824.8 388.9 775.5 395.7 762.9 403.0 752.9 393.2 711.8 423.8 699.0 430.9 691.0 418.4 669.6 386.5 647.3 359.0 636.2 347.4 584.6 291.8 553.3 258.5 528.5 231.4 516.7 222.1 494.2 254.3 453.2 313.1 375.3 260.1 373.7 257.6 377.2 249.6 354.9 131.2 346.7 133.4 260.3 148.4 271.7 209.7 252.6 212.8 164.9 228.5 153.9 231.9 92.4 249.5 96.5 263.6" fill="none" stroke="#fff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/><path d="M847.0 452.1 859.3 451.9 863.4 447.6 886.9 423.3 853.9 389.5 824.8 388.9 775.5 395.7 762.9 403.0 752.9 393.2 711.8 423.8 699.0 430.9 691.0 418.4 669.6 386.5 647.3 359.0 636.2 347.4 584.6 291.8 553.3 258.5 528.5 231.4 516.7 222.1 494.2 254.3 453.2 313.1 375.3 260.1 373.7 257.6 377.2 249.6 354.9 131.2 346.7 133.4 260.3 148.4 271.7 209.7 252.6 212.8 164.9 228.5 153.9 231.9 92.4 249.5 96.5 263.6" fill="none" stroke="#c2185b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(847.0 452.1)"><path d="M0 0C-5-14-17-20-17-34a17 17 0 1 1 34 0C17-20 5-14 0 0z" fill="#8a1548" stroke="#fff" stroke-width="3"/><circle cy="-34" r="6" fill="#fff"/><g transform="translate(0 12)"><rect x="-100.0" width="200" height="32" rx="6" fill="#5b1030"/><text y="22" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">Shor Yoshuv Institute</text></g></g><g transform="translate(96.5 263.6)"><path d="M0 0C-5-14-17-20-17-34a17 17 0 1 1 34 0C17-20 5-14 0 0z" fill="#8a1548" stroke="#fff" stroke-width="3"/><circle cy="-34" r="6" fill="#fff"/><g transform="translate(8 12)"><rect x="-102.0" width="204" height="32" rx="6" fill="#5b1030"/><text y="22" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">Rabbi Hurwitz’s house</text></g></g></svg></div>
+<p class="cr"><span class="sw np">Swipe the map to see the whole route. </span>Map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Route by OSRM.</p>
+</div><div><h3>Walking from Shor Yoshuv to Rabbi Hurwitz’s</h3><p>About 0.7 miles, or 15 minutes on foot.</p>
+<ol class="walk"><li>Leave by <b>Cedar Lawn Ave</b></li><li>Right on <b>Virginia St</b></li><li>Left on <b>Empire Ave</b></li><li>Right on <b>Sage St</b></li><li>Left on <b>Bolton Rd</b></li><li>Left on <b>Beach 9th St</b></li><li>Right on <b>Channing Rd</b>, cross Beach 12th St, and continue to <b>12-17</b></li></ol></div></div>
+</div></section></main>
+
+<style>
+.foot{background:var(--wine);color:#fff;text-align:center}.foot h2{margin-bottom:10px}.foot .btn{margin-top:22px}
+dialog{border:0;border-radius:16px;padding:20px;width:min(720px,94vw);max-height:92vh;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#2a0a18cc}
+dialog img{width:100%;display:block;border:1px solid #ccc;margin-top:14px;background:#fff}.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.alt{background:var(--tint);color:var(--ink)}
+</style>
+<footer class="foot band np"><div class="in"><h2>See you on Shabbos</h2><p>Print the guide before Shabbos starts, so you have it without your phone.</p><button class="btn" id="print2" type="button">Print the one-page guide</button></div></footer>
+<dialog id="dlg" class="np" aria-labelledby="dt"><h3 id="dt">One-page guide</h3><p id="how">Press and hold the page below (or right-click it) to save it, then print it.</p>
+<div class="row"><button class="btn" id="pdf" type="button" hidden>Save as PDF</button><button class="btn alt" id="close" type="button">Close</button></div><p id="msg" role="status"></p><img id="sheet" alt="Printable one-page guide with the schedule, addresses and map"></dialog>
+
+<style media="print">
+@page{size:auto;margin:.4in}
+:root,:root[data-theme]{color-scheme:light!important;--bg:#fff;--ink:#000;--soft:#222;--key:#000;--tint:#fff;--line:#aaa;--wine:#fff}
+body{font-size:10.5pt;line-height:1.22}.np{display:none!important}.po{display:block}
+.band{padding:0 0 7pt}.hero,.hero *,.ven article,.ven article *,.foot{color:#000!important;background:#fff}
+.hero .g{display:block}.he{display:none}.hero h1{font-size:25pt}.hero .lead{font-size:10.5pt;margin:4pt 0;max-width:none}.when{margin:0}
+h2{font-size:15pt;border-top:1.5pt solid #000;padding-top:6pt}h3{font-size:12.5pt}
+.what .in{display:block}.what .in>div{margin-top:3pt}.what p+p{margin-top:3pt}
+.days{grid-template-columns:1fr 1fr;gap:20pt;margin-top:5pt}.days h3{border-bottom:1pt solid #000;padding-bottom:3pt}.days li{padding:3pt 0;gap:8pt;grid-template-columns:5.6em 1fr}.t{font-size:12pt}.days b{font-size:11pt}
+.ven{grid-template-columns:1fr 1fr;gap:10pt;margin:5pt 0 0}.ven article{border:1pt solid #000;border-radius:5pt;padding:3pt 8pt}.ven h3{margin-bottom:2pt}
+.map{border-radius:0;margin-top:5pt;overflow:visible}.map svg{min-width:0;width:100%}.rt{display:grid;grid-template-columns:5.1in 1fr;gap:14pt}.rt h3{margin-top:5pt}.map *{print-color-adjust:exact;-webkit-print-color-adjust:exact}.cr{font-size:8pt;margin:2pt 0 0}.cr a{color:#000;text-decoration:none}
+.walk{columns:1;margin-top:4pt}.walk li{padding:1pt 0}
+</style>
+<script>{
+const $=i=>document.getElementById(i);
+// On its own site the button opens the print window. Inside a hosted frame, where printing is blocked, it shows the sheet.
+let dl=null;const framed=self!==top;
+if(framed)window.claude?.use?.("downloads").then(d=>{if(d){dl=d;$("pdf").hidden=false;$("how").textContent="Save it as a PDF, then print it."}}).catch(()=>{});
+const lib=()=>window.jspdf?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";s.onload=ok;s.onerror=no;document.body.append(s)});
+const go=()=>{if(!framed)return print();$("sheet").src="sheet.png";$("dlg").showModal();if(dl)lib().catch(()=>{})};
+$("print").onclick=$("print2").onclick=go;$("close").onclick=()=>$("dlg").close();
+$("pdf").onclick=async()=>{try{await lib();await $("sheet").decode();const p=new jspdf.jsPDF({unit:"in",format:"letter",compress:true});p.addImage($("sheet"),"PNG",0,0,8.5,11);await dl.save({filename:"Ufruf-guide.pdf",data:p.output("blob")});$("msg").textContent=""}catch(e){$("msg").textContent="That didn’t save. You can still save the picture below and print it."}};
+}</script></body></html>
